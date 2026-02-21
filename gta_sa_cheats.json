@@ -1,0 +1,649 @@
+{
+  "cheats": [
+    {
+      "id": 1,
+      "code": "HESOYAM",
+      "effect": "Здоровье, броня, $250,000",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 2,
+      "code": "BAGUVIX",
+      "effect": "Бессмертие (огнестрельное)",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 3,
+      "code": "CVWKXAM",
+      "effect": "Бессмертие (полное)",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "code": "KANGAROO",
+      "effect": "Суперпрыжок",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "code": "IAVENJQ",
+      "effect": "Максимум здоровья",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "code": "AEDUWNV",
+      "effect": "Бесконечная выносливость",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "code": "IOJUFZN",
+      "effect": "Режим бунта",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "code": "PRIEBJ",
+      "effect": "Соблазнение",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "code": "HELLOLADIES",
+      "effect": "Максимум сексуальности",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "code": "BTCDBCB",
+      "effect": "Толстый",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "code": "KVGYZQK",
+      "effect": "Худой",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "code": "JYSDSOD",
+      "effect": "Максимум мышечной массы",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 13,
+      "code": "OGXYSDP",
+      "effect": "Средняя мышечная масса",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "code": "AJLOJYQY",
+      "effect": "Пешеходы атакуют друг друга",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "code": "BAGOWPG",
+      "effect": "Награда за голову",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "code": "FOOOXFT",
+      "effect": "Все вооружены",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "code": "SZMAIMR",
+      "effect": "Агрессивные водители",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "code": "MROEMZH",
+      "effect": "Банды везде",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "code": "BIFBUZZ",
+      "effect": "Банды контролируют улицы",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "code": "AFZLLQLL",
+      "effect": "Солнечно",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 21,
+      "code": "ICIKPYH",
+      "effect": "Очень солнечно",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 22,
+      "code": "ALNSFMZO",
+      "effect": "Облачно",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 23,
+      "code": "AUIFRVQS",
+      "effect": "Дождливо",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 24,
+      "code": "CFVFGMJ",
+      "effect": "Туман",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 25,
+      "code": "YSOHNUL",
+      "effect": "Быстрое время",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 26,
+      "code": "PPGWJHT",
+      "effect": "Быстрая игра",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 27,
+      "code": "LIYOAAY",
+      "effect": "Медленная игра",
+      "category": "Игрок",
+      "notes": ""
+    },
+    {
+      "id": 28,
+      "code": "LXGIWYL",
+      "effect": "Набор оружия 1 (любитель)",
+      "category": "Оружие",
+      "notes": ""
+    },
+    {
+      "id": 29,
+      "code": "KJKSZPJ",
+      "effect": "Набор оружия 2 (профи)",
+      "category": "Оружие",
+      "notes": ""
+    },
+    {
+      "id": 30,
+      "code": "UZUMYMW",
+      "effect": "Набор оружия 3 (псих)",
+      "category": "Оружие",
+      "notes": ""
+    },
+    {
+      "id": 31,
+      "code": "NCSGDAG",
+      "effect": "Стрельба на ходу",
+      "category": "Оружие",
+      "notes": ""
+    },
+    {
+      "id": 32,
+      "code": "OUIQDMW",
+      "effect": "Прицеливание в машине",
+      "category": "Оружие",
+      "notes": ""
+    },
+    {
+      "id": 33,
+      "code": "AIWPRTON",
+      "effect": "Танк Rhino",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 34,
+      "code": "ROCKETMAN",
+      "effect": "Реактивный ранец",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 35,
+      "code": "YECGAA",
+      "effect": "Парашют",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 36,
+      "code": "JUMPJET",
+      "effect": "Самолёт Hydra",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 37,
+      "code": "KGGGDKP",
+      "effect": "Катер-амфибия",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 38,
+      "code": "VROCKPOKEY",
+      "effect": "Гоночная машина 1",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 39,
+      "code": "VPJTQWV",
+      "effect": "Гоночная машина 2",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 40,
+      "code": "WHERESTHEFUN",
+      "effect": "Гоночная машина 3",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 41,
+      "code": "RIPAZHA",
+      "effect": "Самолёт Stunt",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 42,
+      "code": "MONSTERMASH",
+      "effect": "Грузовик-монстр",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 43,
+      "code": "PDNEJOH",
+      "effect": "Гоночная машина 4",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 44,
+      "code": "VTYQDSD",
+      "effect": "Гоночная машина 5",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 45,
+      "code": "FLYINGFISH",
+      "effect": "Летающая машина",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 46,
+      "code": "AMOMHRER",
+      "effect": "Грузовик с прицепом",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 47,
+      "code": "EEGCYXT",
+      "effect": "Бульдозер",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 48,
+      "code": "URKQSRK",
+      "effect": "Гоночная машина 6",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 49,
+      "code": "AGBDLCID",
+      "effect": "Монстр-трак 2",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 50,
+      "code": "OHDUDE",
+      "effect": "Вертолёт Hunter",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 51,
+      "code": "AKJJYGLC",
+      "effect": "Квадроцикл",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 52,
+      "code": "ITSALLBULL",
+      "effect": "Бульдозер",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 53,
+      "code": "CQZIJMB",
+      "effect": "Грузовик-монстр",
+      "category": "Транспорт",
+      "notes": ""
+    },
+    {
+      "id": 54,
+      "code": "TURNUPTHEHEAT",
+      "effect": "+2 звезды розыска",
+      "category": "Полиция",
+      "notes": ""
+    },
+    {
+      "id": 55,
+      "code": "TURNDOWNTHEHEAT",
+      "effect": "0 звёзд розыска",
+      "category": "Полиция",
+      "notes": ""
+    },
+    {
+      "id": 56,
+      "code": "BRINGITON",
+      "effect": "6 звёзд розыска",
+      "category": "Полиция",
+      "notes": ""
+    },
+    {
+      "id": 57,
+      "code": "AEZAKMI",
+      "effect": "Никогда не ловят",
+      "category": "Полиция",
+      "notes": ""
+    },
+    {
+      "id": 58,
+      "code": "YOUWONTTAKEMEALIVE",
+      "effect": "2 звезды розыска",
+      "category": "Полиция",
+      "notes": ""
+    },
+    {
+      "id": 59,
+      "code": "SPEEDITUP",
+      "effect": "Ускорение времени",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 60,
+      "code": "SLOWITDOWN",
+      "effect": "Замедление времени",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 61,
+      "code": "NATURALTALENT",
+      "effect": "Максимум навыков",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 62,
+      "code": "WORSHIPME",
+      "effect": "Максимум уважения",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 63,
+      "code": "STATEOFEMERGENCY",
+      "effect": "Хаос в городе",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 64,
+      "code": "TIMEFLIESWHENYOU",
+      "effect": "Быстрое время",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 65,
+      "code": "BLUESUEDESHOES",
+      "effect": "Элвис Пресли",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 66,
+      "code": "GOODBYECRUELWORLD",
+      "effect": "Самоубийство",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 67,
+      "code": "PLEASANTLYWARM",
+      "effect": "Солнечно",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 68,
+      "code": "TOODAMNHOT",
+      "effect": "Очень солнечно",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 69,
+      "code": "GHOSTTOWN",
+      "effect": "Меньше пешеходов",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 70,
+      "code": "NINJATOWN",
+      "effect": "Ниндзя",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 71,
+      "code": "BUBBLECARS",
+      "effect": "Машины в пузырях",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 72,
+      "code": "CRAZYTOWN",
+      "effect": "Все сходят с ума",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 73,
+      "code": "GREENLIGHT",
+      "effect": "Все светофоры зелёные",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 74,
+      "code": "GUSHTHEFISH",
+      "effect": "Пешеходы в воде",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 75,
+      "code": "WHEELSONLYPLEASE",
+      "effect": "Видны только колёса",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 76,
+      "code": "SEAWAYS",
+      "effect": "Машины плавают",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 77,
+      "code": "EVERYONEISRICH",
+      "effect": "Все богатые",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 78,
+      "code": "RUBBISHCARS",
+      "effect": "Машины из мусора",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 79,
+      "code": "STAYSAFE",
+      "effect": "Пешеходы добрые",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 80,
+      "code": "ONLYHOMIESALLOWED",
+      "effect": "Только банды",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 81,
+      "code": "PROFESSIONALKILLER",
+      "effect": "Набор убийцы",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 82,
+      "code": "THGLOJ",
+      "effect": "Меньше трафика",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 83,
+      "code": "FVTMNBZ",
+      "effect": "Только сельский транспорт",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 84,
+      "code": "BDGGGG",
+      "effect": "Пешеходы с оружием",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 85,
+      "code": "ZSOXFSQ",
+      "effect": "Замедление времени 2",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 86,
+      "code": "UNBELIEVABLESTUNTS",
+      "effect": "Трюки",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 87,
+      "code": "STICKLIKEGLUE",
+      "effect": "Замедление времени",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 88,
+      "code": "FLYINGTOSTAGE",
+      "effect": "Самолёт",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 89,
+      "code": "GAMBLER",
+      "effect": "Азарные игры",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 90,
+      "code": "BETTERNOTHANNOBODY",
+      "effect": "Банды с оружием",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 91,
+      "code": "SURROUNDEDBYNIGGAS",
+      "effect": "Банды вокруг",
+      "category": "Специальные",
+      "notes": ""
+    },
+    {
+      "id": 92,
+      "code": "DULLSKULL",
+      "effect": "Пасхалка",
+      "category": "Специальные",
+      "notes": ""
+    }
+  ],
+  "next_id": 93
+}
